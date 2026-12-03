@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env*
+!.env.example
+*.zip
+
+# Claves de firma y estado local
+*.jks
+*.keystore
+*.p12
+*.pfx
+.wrangler/
+.android/

@@ -1,0 +1,146 @@
+.educational-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.educational-video-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  border: 1px solid var(--stage-border, #cadcd6);
+  border-radius: 16px;
+  background: #fff;
+  color: var(--stage-ink, #17584f);
+  overflow-wrap: anywhere;
+}
+
+.educational-video-card-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.educational-video-card-heading > svg {
+  flex: none;
+  color: var(--stage-accent, #176b62);
+}
+
+.educational-video-card h4 {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.educational-video-publisher,
+.educational-video-description {
+  margin: 0;
+  color: #405d54;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.educational-video-publisher {
+  margin-top: 4px;
+}
+
+.educational-video-actions,
+.educational-video-credit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+}
+
+.educational-video-actions {
+  margin-top: auto;
+}
+
+.educational-video-actions .button.small,
+.educational-video-source {
+  min-height: 44px;
+}
+
+.educational-video-source,
+.educational-video-references a {
+  color: #176456;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.educational-video-source {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.educational-video-source svg,
+.educational-video-references a svg {
+  flex: none;
+  vertical-align: middle;
+}
+
+.educational-video-source:focus-visible,
+.educational-video-references a:focus-visible,
+.educational-video-references summary:focus-visible {
+  outline: 2px solid #176456;
+  outline-offset: 3px;
+}
+
+.educational-video-player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 65vh;
+  border: 0;
+  border-radius: 12px;
+  background: #122e2a;
+}
+
+.educational-video-credit {
+  justify-content: space-between;
+  margin-top: 10px;
+  color: #405d54;
+  font-size: 12px;
+}
+
+.clinic-video-heading,
+.stage-video-status {
+  margin: 14px 0 0;
+  color: #405d54;
+  font-size: 13px;
+}
+
+.educational-video-references {
+  margin-top: 22px;
+  padding: 12px 0;
+  border-top: 1px solid #d0e2c8;
+}
+
+.educational-video-references summary {
+  padding: 8px 0;
+  cursor: pointer;
+  color: #185e43;
+  font-weight: 700;
+}
+
+.educational-video-references ul {
+  display: grid;
+  gap: 12px;
+  margin: 6px 0 0;
+  padding-left: 22px;
+}
+
+.educational-video-references small {
+  display: block;
+  margin-top: 3px;
+  color: #405d54;
+}
+
+@media (max-width: 650px) {
+  .educational-video-grid { grid-template-columns: minmax(0, 1fr); }
+}

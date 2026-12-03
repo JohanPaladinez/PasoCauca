@@ -1,0 +1,72 @@
+.demo-launch {
+  position: fixed;
+  bottom: 14px;
+  right: 18px;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #a6cec1;
+  border-radius: 30px;
+  background: #e5f3eb;
+  color: #075f53;
+  padding: 10px 16px;
+  box-shadow: 0 4px 20px #075f5320;
+  font:
+    600 12px "DM Sans Variable",
+    "Segoe UI",
+    sans-serif;
+  cursor: pointer;
+}
+.demo-launch:hover {
+  background: #cce9dc;
+}
+.demo-launch:focus-visible {
+  outline: 3px solid #007565;
+  outline-offset: 3px;
+}
+.demo-help {
+  line-height: 1.65;
+}
+.demo-help h3 {
+  margin-top: 24px;
+}
+.demo-help p,
+.demo-help li {
+  font-size: 14px;
+}
+.demo-help li {
+  margin: 8px 0;
+}
+.demo-help .button {
+  margin: 12px 0;
+}
+.demo-intro {
+  background: linear-gradient(120deg, #d8f0e4, #f4f5dd);
+  border: 1px solid #bbdacb;
+  border-radius: 14px;
+  padding: 18px;
+}
+.demo-intro strong {
+  font-size: 20px;
+  color: #075f53;
+}
+.demo-status {
+  padding: 12px;
+  background: #eef6ef;
+  border-radius: 10px;
+}
+.main-shell {
+  padding-bottom: 52px;
+}
+@media (max-width: 600px) {
+  .demo-launch {
+    bottom: 10px;
+    right: 12px;
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+  .login-page {
+    padding-bottom: 48px;
+  }
+}

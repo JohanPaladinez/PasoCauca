@@ -1,0 +1,138 @@
+/* Identidad interior: verde profundo, jade y salvia. Solo presentación en pantalla. */
+@media screen {
+  .app-shell {
+    --green: #087965;
+    --green-dark: #075b4e;
+    --muted: #5c766e;
+    --border: #cfe1d8;
+    --radius: 16px;
+    color: #21483e;
+    background: radial-gradient(ellipse at 95% 0%, #d6eadb 0, transparent 48%), linear-gradient(135deg, #f1f6ef, #eaf4ef 60%, #f6f8f1);
+  }
+  .app-shell .sidebar {
+    background: radial-gradient(ellipse at 0% 100%, #177a6559, transparent 60%), linear-gradient(160deg, #064f47, #076657 55%, #074e43);
+    color: #f1f7e8;
+    border-right: 1px solid #0a6556;
+    box-shadow: 8px 0 28px #0b544112;
+  }
+  .app-shell .sidebar .brand { color: #f4f8e9; }
+  .app-shell .sidebar .brand-icon { background: #d6e8b9; color: #0b6050; box-shadow: 0 5px 14px #003a3226; }
+  .app-shell .sidebar .brand small, .app-shell .workspace-label { color: #b5d4c2; }
+  .app-shell .sidebar nav a { color: #d4e7dc; border: 1px solid transparent; transition: background .18s, border-color .18s; }
+  .app-shell .sidebar nav a:hover { background: #ffffff12; border-color: #badbc329; }
+  .app-shell .sidebar nav a.active { color: #124e3f; background: linear-gradient(105deg, #dcebc5, #bcdcca); border-color: #e5f0d5; box-shadow: 0 5px 14px #003b3026; font-weight: 700; }
+  .app-shell .sidebar nav a.active::before { background: #d5e99f; }
+  .app-shell .sidebar-help { background: linear-gradient(145deg, #ffffff13, #dcebb909); border-color: #d6e9bf38; box-shadow: inset 0 1px 0 #ffffff12; }
+  .app-shell .sidebar-help h4 { color: #f0f6df; }
+  .app-shell .sidebar-help p { color: #c0d9ca; }
+  .app-shell .sidebar-help a { color: #e0edb8; }
+  .app-shell .sidebar-help .tiny-icon { background: #d6e7b9; color: #31654a; }
+  .app-shell .sidebar-bottom, .app-shell .sidebar-bottom small { color: #b2cebd; }
+  .app-shell .status-dot { background: #badb98; }
+  .app-shell .topbar { background: linear-gradient(100deg, #ffffffed, #e5f0e6ed); border-bottom-color: #c9ded2; box-shadow: 0 3px 18px #0c604107; }
+  .app-shell .topbar-context { color: #637e71; }
+  .app-shell .topbar-context strong { color: #285d4c; }
+  .app-shell .user-avatar { color: #f1f6df; background: linear-gradient(135deg, #21886b, #075d4d); box-shadow: 0 0 0 4px #deebd6; }
+  .app-shell .user-info small { color: #5d786a; }
+  .app-shell .page-heading {
+    padding: 25px 29px;
+    border: 1px solid #bfdacb;
+    border-left: 5px solid #19896d;
+    border-radius: 18px;
+    background: radial-gradient(ellipse at 105% 0%, #b9d6a77d, transparent 57%), linear-gradient(115deg, #e0f0e7, #f1f6e7);
+    box-shadow: 0 8px 25px #246b4a08, inset 0 1px 0 #ffffffb3;
+  }
+  .app-shell .page-heading h1 { color: #105c4c; }
+  .app-shell .page-heading .eyebrow { color: #33785e; }
+  .app-shell .page-heading p { color: #4f7465; }
+  .app-shell .panel { border-color: #cfdfd3; background: linear-gradient(140deg, #ffffff, #f7faf4); box-shadow: 0 8px 24px #1b60440b, 0 2px 4px #1b604404; }
+  .app-shell .panel-header { background: linear-gradient(110deg, #e4f0e8, #f0f5e6); border-bottom: 1px solid #d3e3d6; }
+  .app-shell .panel-header h2, .app-shell .section-heading h2 { color: #175c49; }
+  .app-shell .panel-header p, .app-shell .section-heading p { color: #5b7968; }
+  .app-shell .button { border-color: #b9d4c4; background: #f9fcf6; color: #235c46; box-shadow: 0 2px 4px #1b604405; }
+  .app-shell .button:hover:not(:disabled) { background: #e1efdf; border-color: #83b798; }
+  .app-shell .button.primary { color: #fff; background: linear-gradient(115deg, #10886e, #086451); border-color: #08725b; box-shadow: 0 5px 12px #08645126, inset 0 1px 0 #ffffff20; }
+  .app-shell .button.primary:hover:not(:disabled) { background: linear-gradient(115deg, #08735c, #064e40); }
+  .app-shell .button.danger { background: #a32736; color: #fff; border-color: #a32736; }
+  .app-shell .button.danger:hover:not(:disabled) { background: #862331; border-color: #862331; }
+  .app-shell input:not([type='checkbox']):not([type='radio']), .app-shell select, .app-shell textarea { background-color: #fbfdf8; border-color: #c3d8c9; color: #254c3e; }
+  .app-shell input:focus, .app-shell select:focus, .app-shell textarea:focus { border-color: #2b9879; box-shadow: 0 0 0 3px #21967516; }
+  .app-shell .search-field { background: #fbfdf8; border-color: #bed5c7; color: #357b60; }
+  .app-shell .search-field input { background: transparent; }
+  .app-shell .list-toolbar, .app-shell .medical-contacts-filters { background: linear-gradient(105deg, #eaf4eb, #f3f7e9); border-bottom-color: #cfdfcb; }
+  .app-shell table th { background: #e5efe2; color: #3e6c51; border-bottom-color: #cedfc9; }
+  .app-shell table tbody tr:nth-child(even) { background: #f1f7ed80; }
+  .app-shell table tbody tr:hover { background: #e9f3e2; }
+  .app-shell table td { border-bottom-color: #dfebdc; }
+  .app-shell .initials { background: linear-gradient(140deg, #d4e9c1, #cee6dc); color: #216149; border: 1px solid #bdd4b3; }
+  .app-shell .patient-name, .app-shell .patient-cell strong { color: #195b47; }
+  .app-shell .patient-summary { background: linear-gradient(110deg, #dcebd9, #eef5e8); border-color: #bfd6bd; }
+  .app-shell .stat-card { background: linear-gradient(145deg, #fff, #edf6e5); border-color: #c8dfc6; border-top: 3px solid #6ba481; box-shadow: 0 7px 20px #235e4110; }
+  .app-shell .stat-card > strong { color: #11644d; }
+  .app-shell .stat-top > span:first-child { color: #426852; }
+  .app-shell .stat-card > small { color: #617960; }
+  .app-shell .welcome-banner { background: radial-gradient(ellipse at 95% 0%, #20987a70, transparent 65%), linear-gradient(120deg, #075c50, #0c7962); border: 1px solid #0b7961; box-shadow: 0 12px 30px #0a67421b; }
+  .app-shell .welcome-banner h2 { color: #f4f8e6; }
+  .app-shell .welcome-banner .eyebrow, .app-shell .welcome-banner p { color: #cce2cf; }
+  .app-shell .welcome-banner a { color: #e4efbd; }
+  .app-shell .welcome-banner .banner-tag { color: #e0edc5; border-color: #cfe5bc45; background: #ffffff0a; }
+  .app-shell .resource-callout { background: linear-gradient(110deg, #d8eac9, #d7ece0); border-color: #bad6b6; box-shadow: 0 5px 15px #376b4110; }
+  .app-shell .resource-callout p { color: #527250; }
+  .app-shell .medical-contact-card { background: linear-gradient(150deg, #e2f1e8 0%, #f6faef 52%, #fff 100%); border-color: #bed9c8; border-top: 4px solid #3c9275; box-shadow: 0 7px 22px #175e4210; transition: box-shadow .2s, border-color .2s; }
+  .app-shell .medical-contact-card:nth-child(3n + 2) { background: linear-gradient(150deg, #e7f0d7, #f7faef 52%, #fff); border-top-color: #7b9e60; }
+  .app-shell .medical-contact-card:nth-child(3n) { background: linear-gradient(150deg, #daeee7, #f1f8f0 52%, #fff); border-top-color: #258b78; }
+  .app-shell .medical-contact-card:hover { border-color: #83b89c; box-shadow: 0 12px 28px #175e421a; }
+  .app-shell .medical-contact-icon { background: linear-gradient(140deg, #12866b, #08634e); color: #e8f2c9; box-shadow: 0 4px 10px #0b695421; }
+  .app-shell .medical-contact-heading h2 { color: #144f3e; }
+  .app-shell .medical-contact-specialty { color: #246d50; }
+  .app-shell .medical-contact-details { color: #547660; }
+  .app-shell .medical-contact-details svg { color: #4a8b64; }
+  .app-shell .medical-contact-actions { border-top-color: #caddc7; }
+  .app-shell .medical-contact-actions .button { background: #e0efda; color: #1c6043; border-color: #b9d5ad; }
+  .app-shell .directory-nav > button { color: #4e775c; background: #edf5e7; border: 1px solid #d7e6cf; }
+  .app-shell .directory-nav > button.selected { background: linear-gradient(115deg, #167c60, #10644d); color: #f5f8e9; border-color: #137252; box-shadow: 0 4px 12px #1767441a; }
+  .app-shell .evidence-card { background: linear-gradient(110deg, #f0f7e9, #fff); border-color: #cadfc0; border-left: 3px solid #8caf71; box-shadow: 0 4px 14px #33623b08; }
+  .app-shell .evidence-card:hover { background: linear-gradient(110deg, #e0efda, #f9fcf5); border-color: #8db27c; }
+  .app-shell .evidence-card h3 { color: #285e3f; }
+  .app-shell .evidence-card small { color: #5c7d4d; }
+  .app-shell .evidence-card p { color: #54715a; }
+  .app-shell .article-card { background: linear-gradient(140deg, #e9f3df, #fbfdf8); border-top: 3px solid #86a76c; }
+  .app-shell .article-card p { color: #557153; }
+  .app-shell .wizard-main { background: linear-gradient(160deg, #f4f9ef, white 40%); border-color: #c1d9be; box-shadow: 0 10px 30px #245a3810; }
+  .app-shell .wizard-steps > button { color: #52715b; }
+  .app-shell .wizard-steps > button.current { color: #fff; background: linear-gradient(115deg, #148263, #0b654f); box-shadow: 0 5px 14px #1867461c; }
+  .app-shell .wizard-steps > button.current > span { background: #daebbc; color: #225d40; border-color: #e4f1c9; }
+  .app-shell .foot-form h3 { background: linear-gradient(100deg, #d8eacc, #e8f2df); color: #356143; border-left: 3px solid #6e9d60; }
+  .app-shell .finding-field { border-bottom-color: #dce8d5; }
+  .app-shell .assessment-help { border-color: #b9d6bf; background: #f0f7ec; }
+  .app-shell .assessment-help-toggle { background: linear-gradient(115deg, #cfe7d6, #e2efcf); color: #195b40; }
+  .app-shell .assessment-help-toggle small { color: #456d4c; }
+  .app-shell .video-tile { background: linear-gradient(125deg, #fff, #e8f3e0); border-color: #bfd7b6; }
+  .app-shell .video-tile:disabled { background: #edf3e7; opacity: 1; color: #5b7455; }
+  .app-shell .video-tile small { color: #5e7656; }
+  .app-shell .photo-section { background: linear-gradient(120deg, #e3f0e3, #f4f8e9); border-color: #bcd5b6; }
+  .app-shell .timeline-card, .app-shell .review-entry { background: linear-gradient(110deg, #f0f7e9, #fff); border-color: #c9dfbf; box-shadow: 0 5px 15px #2c623708; }
+  .app-shell .management-tabs { background: linear-gradient(105deg, #cee5d8, #e0eccb); border: 1px solid #bdd5b9; box-shadow: inset 0 1px 0 #ffffffb0; }
+  .app-shell .management-tabs button { color: #375f43; }
+  .app-shell .management-tabs button.active { background: linear-gradient(115deg, #158363, #0a634d); color: #fff; }
+  .app-shell .admin-article, .app-shell .medical-contacts-admin-row { border-bottom-color: #d6e5d0; }
+  .app-shell .admin-article:nth-child(even), .app-shell .medical-contacts-admin-row:nth-child(even) { background: #edf5e580; }
+  .app-shell .modal { border: 1px solid #bed6c0; box-shadow: 0 25px 80px #064a3933; background: linear-gradient(145deg, #f4f9ed, #fff 55%); }
+  .app-shell .modal > header { border-bottom: 1px solid #d0e2c8; padding-bottom: 16px; }
+  .app-shell .modal > header h2 { color: #185e43; }
+  .app-shell .clinical-notice, .app-shell .app-footer { color: #5c7964; }
+  /* Los colores clínicos conservan su significado, por encima de la decoración. */
+  .app-shell .wizard-main.severity-caution { background: linear-gradient(#fff4d9, #fffdf6 420px); border-color: #dec17b; }
+  .app-shell .wizard-main.severity-urgent { background: linear-gradient(#ffe7e5, #fffaf8 500px); border-color: #dc9a9a; }
+  .app-shell .result-R0 .result-heading { background: linear-gradient(110deg, #d9edcf, #e7f4dd); color: #285e36; }
+  .app-shell .result-R1 .result-heading { background: linear-gradient(110deg, #dfedbf, #eef5d9); color: #405c21; }
+  .app-shell .result-R2 .result-heading, .app-shell .result-INCOMPLETE .result-heading { background: linear-gradient(110deg, #ffe7ac, #fff3d6); color: #78551c; }
+  .app-shell .result-R3 .result-heading { background: linear-gradient(110deg, #ffd5ad, #ffe9d3); color: #894521; }
+  .app-shell .result-ACTIVE .result-heading { background: linear-gradient(110deg, #f7c9c9, #ffe9e5); color: #922c37; }
+}
+@media screen and (max-width: 700px) {
+  .app-shell .page-heading { padding: 20px 18px; border-radius: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-shell .medical-contact-card, .app-shell .sidebar nav a { transition: none; }
+}
